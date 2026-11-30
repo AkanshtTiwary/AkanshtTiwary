@@ -154,18 +154,6 @@
 
 <br/>
 
-<!-- ░░░ ACTIVITY GRAPH ░░░ -->
-
-<div align="center">
-
-<img
-  src="https://github-readme-activity-graph.vercel.app/graph?username=AkanshtTiwary&bg_color=0D1117&color=00FF41&line=00FF41&point=FF6B35&area_color=00FF41&area=true&hide_border=true&custom_title=COMMIT+ACTIVITY+LOG"
-  alt="Activity Graph" width="800"/>
-
-</div>
-
-<br/>
-
 <!-- ░░░ DIVIDER ░░░ -->
 <div align="center">
   <img src="./assets/divider.svg" alt="divider" width="800"/>
