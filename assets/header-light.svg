@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="230" viewBox="0 0 800 230">
+  <defs>
+    <pattern id="crt-scan-l" x="0" y="0" width="800" height="4" patternUnits="userSpaceOnUse">
+      <rect width="800" height="1.5" y="0" fill="#00FF41" opacity="0.045"/>
+    </pattern>
+    <radialGradient id="crt-vig-l" cx="50%" cy="50%" r="72%">
+      <stop offset="0%" stop-color="#003B00" stop-opacity="0.18"/>
+      <stop offset="70%" stop-color="#0D1117" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.65"/>
+    </radialGradient>
+    <linearGradient id="beam-grad-l" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00FF41" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00FF41" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#00FF41" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="screen-clip-l">
+      <rect x="10" y="10" width="780" height="210" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <!-- Retro beige/grey CRT monitor frame for Light Mode -->
+  <rect width="800" height="230" fill="#E6EDF3" stroke="#C9D1D9" stroke-width="2" rx="14"/>
+  <rect x="10" y="10" width="780" height="210" fill="#060B08" stroke="#1F2328" stroke-width="2" rx="10"/>
+
+  <g clip-path="url(#screen-clip-l)">
+    <rect x="10" y="10" width="780" height="210" fill="url(#crt-scan-l)"/>
+    <rect x="10" y="10" width="780" height="210" fill="url(#crt-vig-l)"/>
+
+    <rect x="10" y="-40" width="780" height="36" fill="url(#beam-grad-l)">
+      <animate attributeName="y" values="-40;230" dur="4.5s" repeatCount="indefinite"/>
+    </rect>
+
+    <rect x="10" y="10" width="780" height="24" fill="#003B00" fill-opacity="0.45"/>
+    <text x="26" y="26" font-family="Courier New, monospace" font-size="11" fill="#00FF41" opacity="0.85">
+      tty1 · akansh@lpu-node · P39 PHOSPHOR · 9600 BAUD
+    </text>
+    <text x="716" y="26" font-family="Courier New, monospace" font-size="11" fill="#00FF41" opacity="0.75">
+      [ONLINE]
+    </text>
+    <circle cx="704" cy="22" r="3.5" fill="#00FF41">
+      <animate attributeName="opacity" values="1;0.2;1" dur="1.4s" repeatCount="indefinite"/>
+    </circle>
+
+    <text x="38" y="64" font-family="Courier New, monospace" font-size="13" fill="#00AA30">
+      akansh@terminal:~$ <tspan fill="#00FF41">figlet -f standard "AKANSH TIWARY"</tspan>
+    </text>
+
+    <text x="400" y="122" font-family="Courier New, monospace" font-size="44" font-weight="bold" fill="#00FF41" text-anchor="middle" letter-spacing="4" opacity="0.22">
+      AKANSH TIWARY
+      <animate attributeName="opacity" values="0.18;0.32;0.18" dur="2.6s" repeatCount="indefinite"/>
+    </text>
+    <text x="400" y="120" font-family="Courier New, monospace" font-size="44" font-weight="bold" fill="#00FF41" text-anchor="middle" letter-spacing="4">
+      AKANSH TIWARY
+    </text>
+
+    <text x="400" y="156" font-family="Courier New, monospace" font-size="14" fill="#00FF41" text-anchor="middle" opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.2s" begin="0.4s" fill="freeze"/>
+      &gt; Full-Stack MERN Dev  |  CSE @ LPU  |  K-12 English Educator  |  Patent Co-Inventor
+    </text>
+
+    <text x="38" y="196" font-family="Courier New, monospace" font-size="13" fill="#00AA30" opacity="0">
+      <animate attributeName="opacity" values="0;1" dur="0.1s" begin="0.9s" fill="freeze"/>
+      akansh@terminal:~$ <tspan fill="#00FF41">./init_profile.sh --interactive</tspan>
+    </text>
+    <rect x="480" y="184" width="9" height="14" fill="#00FF41" opacity="0">
+      <animate attributeName="opacity" values="1;0;1" dur="1s" begin="1.0s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>

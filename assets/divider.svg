@@ -1,53 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="50" viewBox="0 0 800 50">
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="28" viewBox="0 0 800 28">
   <defs>
-    <style>
-      .mono { font-family: 'Share Tech Mono', 'Courier New', monospace; }
-      @keyframes ellipsis {
-        0%   { opacity: 1; }
-        33%  { opacity: 1; }
-        34%  { opacity: 0; }
-        66%  { opacity: 0; }
-        67%  { opacity: 1; }
-        100% { opacity: 1; }
-      }
-      @keyframes pulse {
-        0%,100% { opacity: 0.4; }
-        50%      { opacity: 1;   }
-      }
-    </style>
+    <linearGradient id="sweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00FF41" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00FF41" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#00FF41" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="div-clip">
+      <rect x="10" y="12" width="780" height="4" rx="2"/>
+    </clipPath>
   </defs>
 
-  <rect width="800" height="50" fill="#0D1117"/>
+  <rect width="800" height="28" fill="none"/>
+  <!-- Base dim phosphor trace -->
+  <line x1="10" y1="14" x2="790" y2="14" stroke="#003B00" stroke-width="1.5"/>
+  <circle cx="10" cy="14" r="2.5" fill="#00FF41" opacity="0.7"/>
+  <circle cx="790" cy="14" r="2.5" fill="#00FF41" opacity="0.7"/>
 
-  <!-- Left dashes -->
-  <text x="20" y="30" class="mono" font-size="13" fill="#00FF41" opacity="0.5">
-    ════════════════════
-  </text>
-
-  <!-- Center label -->
-  <rect x="250" y="12" width="300" height="26" fill="#00FF41" fill-opacity="0.08" rx="4"/>
-  <text x="400" y="30" class="mono" font-size="12" fill="#00FF41" text-anchor="middle"
-        style="animation: pulse 2s ease-in-out infinite;">
-    ══  LOADING NEXT MODULE
-  </text>
-  <!-- Animated dots -->
-  <text x="556" y="30" class="mono" font-size="12" fill="#FF6B35">.</text>
-  <text x="563" y="30" class="mono" font-size="12" fill="#FF6B35">
-    <animate attributeName="opacity" values="0;0;1;1" dur="1.2s" repeatCount="indefinite"/>
-    .
-  </text>
-  <text x="570" y="30" class="mono" font-size="12" fill="#FF6B35">
-    <animate attributeName="opacity" values="0;0;0;1" dur="1.2s" repeatCount="indefinite"/>
-    .  ══
-  </text>
-
-  <!-- Right dashes -->
-  <text x="600" y="30" class="mono" font-size="13" fill="#00FF41" opacity="0.5">
-    ════════════════════
-  </text>
-
-  <!-- Blinking cursor at far right -->
-  <rect x="780" y="18" width="8" height="14" fill="#00FF41">
-    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
-  </rect>
+  <!-- Sweeping phosphor beam -->
+  <g clip-path="url(#div-clip)">
+    <rect x="-160" y="12" width="160" height="4" fill="url(#sweep)">
+      <animate attributeName="x" values="-160;800" dur="2.8s" repeatCount="indefinite"/>
+    </rect>
+  </g>
 </svg>

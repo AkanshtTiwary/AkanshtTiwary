@@ -1,53 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="140" viewBox="0 0 800 140">
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="145" viewBox="0 0 800 145">
   <defs>
-    <style>
-      .mono { font-family: 'Share Tech Mono', 'Courier New', monospace; }
-    </style>
-    <pattern id="scan3" x="0" y="0" width="800" height="4" patternUnits="userSpaceOnUse">
-      <rect width="800" height="1" y="2" fill="#00FF41" opacity="0.03"/>
+    <pattern id="p1-scan" x="0" y="0" width="800" height="4" patternUnits="userSpaceOnUse">
+      <rect width="800" height="1" y="2" fill="#00FF41" opacity="0.035"/>
     </pattern>
   </defs>
 
-  <rect width="800" height="140" fill="#0D1117" rx="8"/>
-  <rect width="800" height="140" fill="url(#scan3)" rx="8"/>
-  <rect x="2" y="2" width="796" height="136" fill="none" stroke="#00FF41" stroke-width="1" rx="7" opacity="0.4"/>
+  <rect width="800" height="145" fill="#0D1117" rx="8"/>
+  <rect width="800" height="145" fill="url(#p1-scan)" rx="8"/>
+  <rect x="1.5" y="1.5" width="797" height="142" fill="none" stroke="#00FF41" stroke-width="1" stroke-opacity="0.45" rx="7"/>
 
-  <!-- Title bar -->
-  <rect x="2" y="2" width="796" height="22" fill="#00FF41" fill-opacity="0.08" rx="6"/>
-  <text x="20" y="17" class="mono" font-size="10.5" fill="#00FF41" opacity="0.8">[ DEVICE 01 ]  SECURE BANKING TRANSACTIONS  —  STATUS: MOUNTED</text>
-  <!-- Blinking status -->
-  <circle cx="775" cy="13" r="4" fill="#00FF41">
-    <animate attributeName="opacity" values="1;0.2;1" dur="2s" repeatCount="indefinite"/>
+  <rect x="1.5" y="1.5" width="797" height="24" fill="#003B00" fill-opacity="0.45" rx="7"/>
+  <text x="18" y="17.5" font-family="Courier New, monospace" font-size="11" fill="#00FF41">
+    $ cat ~/projects/SecureBankingTransactions.md
+  </text>
+  <circle cx="776" cy="13.5" r="4" fill="#00FF41">
+    <animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite"/>
   </circle>
 
-  <!-- Project info lines -->
-  <text x="20" y="44" class="mono" font-size="11.5" fill="#00AA30" opacity="0">
-    <animate attributeName="opacity" values="0;1" dur="0.15s" begin="0.3s" fill="freeze"/>
-    $ cat project.conf
+  <text x="22" y="46" font-family="Courier New, monospace" font-size="11" fill="#00AA30">
+    -rw-r--r--  1 akansh  staff   MERN · SECURITY   [PUBLIC REPO]
   </text>
-
-  <text x="20" y="62" class="mono" font-size="11" fill="#00FF41" opacity="0">
-    <animate attributeName="opacity" values="0;1" dur="0.1s" begin="0.6s" fill="freeze"/>
-    DESCRIPTION  :  Full-stack MERN banking system with JWT auth, AES-256 encryption &amp; transaction ledger
+  <text x="22" y="70" font-family="Courier New, monospace" font-size="14" font-weight="bold" fill="#00FF41">
+    # SecureBankingTransactions
   </text>
-  <text x="20" y="78" class="mono" font-size="11" fill="#00FF41" opacity="0">
-    <animate attributeName="opacity" values="0;1" dur="0.1s" begin="0.9s" fill="freeze"/>
-    STACK        :  React · Node.js · Express · MongoDB · JWT · bcrypt
+  <text x="22" y="92" font-family="Courier New, monospace" font-size="12" fill="#00FF41" opacity="0.9">
+    Full-stack MERN banking platform with JWT auth, AES-256 encryption &amp; live ledger.
   </text>
-  <text x="20" y="94" class="mono" font-size="11" fill="#00FF41" opacity="0">
-    <animate attributeName="opacity" values="0;1" dur="0.1s" begin="1.2s" fill="freeze"/>
-    FEATURES     :  OTP verification · role-based access · real-time balance updates
+  <text x="22" y="112" font-family="Courier New, monospace" font-size="11.5" fill="#00AA30">
+    STACK: React · Node.js · Express · MongoDB · JWT · bcrypt · OTP
   </text>
-
-  <!-- Link + badge -->
-  <rect x="20" y="108" width="200" height="20" fill="#00FF41" fill-opacity="0.12" rx="3"/>
-  <text x="30" y="122" class="mono" font-size="11" fill="#00FF41" opacity="0">
-    <animate attributeName="opacity" values="0;1" dur="0.1s" begin="1.5s" fill="freeze"/>
-    ⟶ github.com/AkanshtTiwary/SecureBankingTransactions
-  </text>
-  <rect x="640" y="108" width="140" height="20" fill="#FF6B35" fill-opacity="0.15" rx="3"/>
-  <text x="648" y="122" class="mono" font-size="10" fill="#FF6B35" opacity="0">
-    <animate attributeName="opacity" values="0;1" dur="0.1s" begin="1.6s" fill="freeze"/>
-    CHECKSUM: [OK] ✓
+  <text x="22" y="132" font-family="Courier New, monospace" font-size="11" fill="#00FF41">
+    ⟶ https://github.com/AkanshtTiwary/SecureBankingTransactions
   </text>
 </svg>
