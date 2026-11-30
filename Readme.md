@@ -1,106 +1,282 @@
-<!-- Cyberpunk Gradient Banner with Glitch Effect -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:FF00FF,50:00FFFF,100:FF00CC&height=300&section=header&text=Akansh%20Tiwary&fontSize=70&fontColor=FFFFFF&animation=fadeIn&stroke=00FFFF&strokeWidth=2" />
-</p>
+<!-- ═══════════════════════════════════════════════════════════════
+     AkanshtTiwary — GitHub Profile README
+     Theme  : Boot Sequence / Retro Terminal
+     Palette: #00FF41 (green) · #FF6B35 (amber) · #0D1117 (black) · #1C1C1C (grey)
+     Author : Built with ❤️ and way too much coffee
+═══════════════════════════════════════════════════════════════ -->
 
-<!-- Matrix-Style Dual Typing Effect -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2000&pause=800&color=00FF41&center=true&vCenter=true&width=700&height=70&lines=++%3E_+Building+the+unseen+%3C++;++%3E_+Full+Stack+Architect+%3C++;++%3E_+System+Optimizer+%3C++;++%3E_+404%3A+Sleep+Not+Found+%3C++" />
-</p>
+<!-- ░░░ HERO BANNER — BOOT POST SCREEN ░░░ -->
+<div align="center">
 
-<!-- Neon Pulse Divider -->
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-2925-4ee0-9976-159fbbbd2d0e.gif" width="800">
-</p>
-
-<!--Night Owl image-->
-<div>
-  <img align="right" width="40%" src="https://owlbertsio-resized.s3.amazonaws.com/Popper.psd.full.png">
-</div>
-
-<!--Start Intro-->               
-<p align="left">I am a Full Stack Developer and AI Enthusiast with a huge love for React.js, Node.js, RDBMS, REST API and Data Visualization. </p>
-
-- ✨ Student of life :)
-- 🌱 I’m currently learning many things, I believe that everyday is a learning opportunity.
-- 🎓 Pursuing a Bachelor's in Computer Science
-- 🧠 Consistently grinding Striver Sheet to master DSA—no zero days!
-- ⚙️ Improving backend development skills with Node.js, Express, and MongoDB while building scalable full-stack applications.
-- 🧪 Experimenting with automation tools and intelligent developer utilities.
-- 🎧 Watching Sports + music = the ultimate coding vibe
-<br/>
-
-✉️ **akanshtiwary2k05@gmail.com** <br/>
-🌐 <a href="https://portfolio-omega-sepia-67.vercel.app">Portfolio</a> — Feel free to reach out for collaborations!!
-<!--Languages and Tools Section--> 
-<h2>Tᴇᴄʜ sᴛᴀᴄᴋ & Lᴀᴛᴇsᴛ ʙʟᴏɢs</h2> 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./Skills_Animation_Dark.gif">
-  <source media="(prefers-color-scheme: light)" srcset="./Skills_Animation_White.gif">
-  <img align="left" alt="GIF description" src="./Skills_Animation_White.gif">
+  <source media="(prefers-color-scheme: dark)"  srcset="./assets/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-dark.svg">
+  <img src="./assets/header-dark.svg" alt="Boot sequence: AKANSH TIWARY OS v2.0 LOADED" width="800"/>
 </picture>
-<br />
-<br />
-<br />
 
-<h3 align="left">Current Learning</h3>
-<ul align="left">
-  <li>Deepening my knowledge in Machine Learning and AI.</li>
-  <li>Exploring advanced React.js patterns and state management techniques.</li>
-  <li>Experimenting with automation tools and intelligent developer utilities.</li>
-  <li>Learning Data Structures and Algorithms (DSA) to improve problem-solving and coding efficiency.</li> 
-</ul>
-<br />
-
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/akansh-tiwary2526/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="akansh-tiwary2526" height="30" width="40" /></a>
-<a href="https://github.com/AkanshtTiwary" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="AkanshtTiwary" height="30" width="40" /></a>
-<a href="https://leetcode.com/u/akanshtiwary/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="akanshtiwary" height="30" width="40" /></a>
-
-</p>
-<br/>
-<!-- Snake Game -->
- <div align="center">
-  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
 </div>
 
-## 🚀 Featured Projects:
+<br/>
+
+<!-- ░░░ ONE-LINE PITCH ░░░ -->
+<div align="center">
+
+```
+> I build things that work, teach people who learn, and invent solutions that matter.
+```
+
+[![Profile Views](https://komarev.com/ghpvc/?username=AkanshtTiwary&style=flat-square&color=00FF41&label=VISITORS+LOGGED)](https://github.com/AkanshtTiwary)
+[![GitHub followers](https://img.shields.io/github/followers/AkanshtTiwary?style=flat-square&color=00FF41&labelColor=0D1117&label=FOLLOWERS)](https://github.com/AkanshtTiwary?tab=followers)
+[![GitHub stars](https://img.shields.io/github/stars/AkanshtTiwary?style=flat-square&color=FF6B35&labelColor=0D1117&label=STARS+EARNED)](https://github.com/AkanshtTiwary)
+
+</div>
+
+<br/>
+
+<!-- ░░░ DIVIDER ░░░ -->
+<div align="center">
+  <img src="./assets/divider.svg" alt="divider" width="800"/>
+</div>
+
+<br/>
+
+<!-- ░░░ FEATURED PROJECTS ░░░ -->
 
 <div align="center">
 
-### 🌍 FreakyTravellers
-**Live**: [freaky-travellers.vercel.app](https://freaky-travellers.vercel.app)  
-**Tech Stack**: Next.js 14 • Tailwind CSS • Framer Motion • Zustand • Node.js • Express.js • MongoDB • JWT • Razorpay  
-An AI-powered budget travel optimization web app that finds the cheapest transport, best hotels within your budget, and recommends restaurants. Features smart budget allocation, secure JWT authentication with email OTP, and Razorpay payment integration.
-
----
-
-### 📚 Edvora (StudyNotion)
-**Live**: [edvora-beryl.vercel.app](https://edvora-beryl.vercel.app/)  
-**Tech Stack**: React • Node.js • Express.js • MongoDB  
-A comprehensive EdTech platform for creating, consuming, and rating educational content with an AI-powered virtual teacher. Fast, responsive learning experience with seamless content management.
-
----
-
-### 💼 SmartFolio
-**Live**: [smartfolio-nine.vercel.app](https://smartfolio-nine.vercel.app/)  
-**Description**: An investment portfolio dashboard that brings your stocks, funds, and cash into one clean interface. Always know where you stand and what to do next.
+### `$ ls -la ~/projects/`
 
 </div>
 
+<br/>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=AkanshtTiwary&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=AkanshtTiwary&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=AkanshtTiwary&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+<div align="center">
+  <img src="./assets/project-card-1.svg" alt="SecureBankingTransactions" width="800"/>
+</div>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=AkanshtTiwary&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-<!-- Animated Footer with Wave -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF00FF,50:00FFFF,100:FF00CC&height=150&section=footer&text=Let's%20Build%20Something%20Epic&fontSize=24&fontColor=FFFFFF&animation=twinkling" />
-</p>
+<br/>
+
+<div align="center">
+  <img src="./assets/project-card-2.svg" alt="FreakyTravellers" width="800"/>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="./assets/project-card-3.svg" alt="Forever_ECom_Platform" width="800"/>
+</div>
+
+<br/>
+
+<!-- ░░░ DIVIDER ░░░ -->
+<div align="center">
+  <img src="./assets/divider.svg" alt="divider" width="800"/>
+</div>
+
+<br/>
+
+<!-- ░░░ TECH STACK ░░░ -->
+
+<div align="center">
+
+### `$ lspci && cat /proc/cpuinfo | grep "model name"`
+
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="./assets/techstack.svg" alt="Tech stack hardware enumeration" width="800"/>
+</div>
+
+<br/>
+
+<!-- ░░░ DIVIDER ░░░ -->
+<div align="center">
+  <img src="./assets/divider.svg" alt="divider" width="800"/>
+</div>
+
+<br/>
+
+<!-- ░░░ GITHUB STATS ░░░ -->
+
+<div align="center">
+
+### `$ uptime && df -h && ps aux | grep "commits"`
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<img height="175em"
+  src="https://github-readme-stats.vercel.app/api?username=AkanshtTiwary&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=00FF41&icon_color=00FF41&text_color=00AA30&ring_color=00FF41&border_color=00FF41"
+  alt="GitHub Stats"/>
+&nbsp;
+<img height="175em"
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=AkanshtTiwary&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=00FF41&text_color=00AA30"
+  alt="Top Languages"/>
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<img
+  src="https://github-readme-streak-stats.herokuapp.com/?user=AkanshtTiwary&theme=dark&hide_border=true&background=0D1117&stroke=00FF41&ring=00FF41&fire=FF6B35&currStreakLabel=00FF41&sideLabels=00AA30&dates=1C1C1C"
+  alt="Commit Streak"
+  width="600"/>
+
+</div>
+
+<br/>
+
+<!-- ░░░ CONTRIBUTION SNAKE ░░░ -->
+
+<div align="center">
+
+```
+> RUNNING: git log --oneline --graph --all | animate
+```
+
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+          srcset="https://raw.githubusercontent.com/AkanshtTiwary/AkanshtTiwary/output/github-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)"
+          srcset="https://raw.githubusercontent.com/AkanshtTiwary/AkanshtTiwary/output/github-snake.svg"/>
+  <img src="https://raw.githubusercontent.com/AkanshtTiwary/AkanshtTiwary/output/github-snake-dark.svg"
+       alt="contribution snake" width="800"/>
+</picture>
+
+</div>
+
+<br/>
+
+<!-- ░░░ ACTIVITY GRAPH ░░░ -->
+
+<div align="center">
+
+<img
+  src="https://github-readme-activity-graph.vercel.app/graph?username=AkanshtTiwary&bg_color=0D1117&color=00FF41&line=00FF41&point=FF6B35&area_color=00FF41&area=true&hide_border=true&custom_title=COMMIT+ACTIVITY+LOG"
+  alt="Activity Graph" width="800"/>
+
+</div>
+
+<br/>
+
+<!-- ░░░ DIVIDER ░░░ -->
+<div align="center">
+  <img src="./assets/divider.svg" alt="divider" width="800"/>
+</div>
+
+<br/>
+
+<!-- ░░░ PATENT & ACHIEVEMENTS ░░░ -->
+
+<div align="center">
+
+### `$ modprobe --show-depends achievements.ko`
+
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="./assets/patent-card.svg" alt="Patent: IoT Smart Cushion" width="800"/>
+</div>
+
+<br/>
+
+<div align="center">
+
+```
+╔══════════════════════════════════════════════════════════════╗
+║  ACHIEVEMENT LOG                                             ║
+║                                                              ║
+║  ✓ Patent Co-Inventor — IoT Smart Cushion (Healthcare)       ║
+║  ✓ Full-Stack Developer — MERN Stack Production Apps         ║
+║  ✓ CS Engineering Student — Lovely Professional University   ║
+║  ✓ K-12 English Educator — Building tomorrow's communicators ║
+║  ✓ Open Source Contributor — always shipping                 ║
+╚══════════════════════════════════════════════════════════════╝
+```
+
+</div>
+
+<br/>
+
+<!-- ░░░ CURRENTLY WORKING ON ░░░ -->
+
+<div align="center">
+
+```
+> ps aux | grep "currently_working_on"
+```
+
+```
+PID   PROCESS                        STATUS    CPU%
+───   ────────────────────────────── ───────── ────
+001   AI-agent-with-LangGraph        RUNNING   87%
+002   Full-stack-SaaS-product        RUNNING   65%
+003   Open-source-contribution       RUNNING   43%
+004   Sleep-Apnea-IoT-research       RUNNING   31%
+```
+
+</div>
+
+<br/>
+
+<!-- ░░░ DIVIDER ░░░ -->
+<div align="center">
+  <img src="./assets/divider.svg" alt="divider" width="800"/>
+</div>
+
+<br/>
+
+<!-- ░░░ CONTACT ░░░ -->
+
+<div align="center">
+
+### `$ netstat -a | grep LISTEN`
+
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="./assets/contact.svg" alt="Contact interfaces" width="800"/>
+</div>
+
+<br/>
+
+<div align="center">
+
+[![Email](https://img.shields.io/badge/akanshtiwary2k05%40gmail.com-0D1117?style=for-the-badge&logo=gmail&logoColor=00FF41&labelColor=0D1117)](mailto:akanshtiwary2k05@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00FF41&labelColor=0D1117)](https://linkedin.com/in/akansh-tiwary)
+[![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00FF41&labelColor=0D1117)](https://github.com/AkanshtTiwary)
+
+</div>
+
+<br/>
+
+<!-- ░░░ FOOTER ░░░ -->
+
+<div align="center">
+
+```
+╔══════════════════════════════════════════════════╗
+║                                                  ║
+║   AKANSH TIWARY OS v2.0 — SESSION TERMINATED     ║
+║   uptime: 21 years · commits: countless          ║
+║   next boot: tomorrow, same time                 ║
+║                                                  ║
+║   Thank you for visiting. ⭐ a repo if you like. ║
+║                                                  ║
+╚══════════════════════════════════════════════════╝
+```
+
+*Made with `vim`, `coffee`, and an unhealthy number of Stack Overflow tabs.*
+
+</div>
