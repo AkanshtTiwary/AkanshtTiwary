@@ -1,61 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="310" viewBox="0 0 800 310">
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="290" viewBox="0 0 800 290">
   <defs>
-    <pattern id="ts-scan" x="0" y="0" width="800" height="4" patternUnits="userSpaceOnUse">
-      <rect width="800" height="1" y="2" fill="#00FF41" opacity="0.035"/>
+    <pattern id="tape-scan" x="0" y="0" width="800" height="4" patternUnits="userSpaceOnUse">
+      <rect width="800" height="1" y="2" fill="#FFB000" opacity="0.03"/>
     </pattern>
-    <linearGradient id="ts-bar" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00FF41" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#00FF41" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#00FF41" stop-opacity="0"/>
-    </linearGradient>
   </defs>
 
-  <rect width="800" height="310" fill="#0D1117" rx="8"/>
-  <rect width="800" height="310" fill="url(#ts-scan)" rx="8"/>
-  <rect x="1.5" y="1.5" width="797" height="307" fill="none" stroke="#00FF41" stroke-width="1" stroke-opacity="0.45" rx="7"/>
+  <rect width="800" height="290" fill="#0D1117" rx="8"/>
+  <rect width="800" height="290" fill="url(#tape-scan)" rx="8"/>
+  <rect x="1.5" y="1.5" width="797" height="287" fill="none" stroke="#FFB000" stroke-width="1" stroke-opacity="0.5" rx="7"/>
 
-  <!-- Header -->
-  <rect x="1.5" y="1.5" width="797" height="24" fill="#003B00" fill-opacity="0.45" rx="7"/>
-  <text x="18" y="17.5" font-family="Courier New, monospace" font-size="11" fill="#00FF41" opacity="0.9">
-    $ cat ~/.techstack   [READ-ONLY · PHOSPHOR BUFFER]
+  <rect x="1.5" y="1.5" width="797" height="26" fill="#2D2D2D" rx="7"/>
+  <text x="18" y="18.5" font-family="Courier New, monospace" font-size="11" fill="#FFB000" font-weight="bold">
+    IBM-3420 // MAGNETIC TAPE SUBSYSTEM — TECH STACK REELS
   </text>
 
-  <!-- Animated scan highlight row -->
-  <rect x="16" y="42" width="768" height="22" fill="url(#ts-bar)" rx="3">
-    <animate attributeName="y" values="42;260;42" dur="6s" repeatCount="indefinite"/>
-  </rect>
+  <!-- Left spinning tape reel -->
+  <g transform="translate(88, 155)">
+    <circle cx="0" cy="0" r="52" fill="#141414" stroke="#FFB000" stroke-width="2" stroke-opacity="0.7"/>
+    <circle cx="0" cy="0" r="16" fill="#2D2D2D" stroke="#FF6B35" stroke-width="1.5"/>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="5s" repeatCount="indefinite"/>
+      <line x1="0" y1="-48" x2="0" y2="-18" stroke="#FFB000" stroke-width="3"/>
+      <line x1="41.5" y1="24" x2="15.5" y2="9" stroke="#FFB000" stroke-width="3"/>
+      <line x1="-41.5" y1="24" x2="-15.5" y2="9" stroke="#FFB000" stroke-width="3"/>
+    </g>
+    <text x="0" y="74" font-family="Courier New, monospace" font-size="10" fill="#FF6B35" text-anchor="middle">REEL-A // ACTIVE</text>
+  </g>
 
-  <!-- Dotfile lines -->
-  <text x="24" y="54" font-family="Courier New, monospace" font-size="12" fill="#00AA30"># ~/.techstack — loaded at login</text>
+  <!-- Subsystem registers -->
+  <text x="172" y="58" font-family="Courier New, monospace" font-size="11.5" fill="#FF6B35" font-weight="bold">REG-01 [LANGUAGES]</text>
+  <text x="172" y="76" font-family="Courier New, monospace" font-size="12" fill="#FFB000">Python · JavaScript · TypeScript · Java · C/C++ · HTML5 · CSS3</text>
+  <line x1="172" y1="90" x2="776" y2="90" stroke="#2D2D2D" stroke-width="1"/>
 
-  <text x="24" y="84" font-family="Courier New, monospace" font-size="12.5" fill="#00FF41" font-weight="bold">[languages]</text>
-  <text x="160" y="84" font-family="Courier New, monospace" font-size="12.5" fill="#00FF41">Python · JavaScript · TypeScript · Java · C/C++ · HTML5 · CSS3</text>
+  <text x="172" y="112" font-family="Courier New, monospace" font-size="11.5" fill="#FF6B35" font-weight="bold">REG-02 [MERN &amp; FULL-STACK]</text>
+  <text x="172" y="130" font-family="Courier New, monospace" font-size="12" fill="#FFB000">React · Next.js · Node.js · Express.js · MongoDB · TailwindCSS</text>
+  <line x1="172" y1="144" x2="776" y2="144" stroke="#2D2D2D" stroke-width="1"/>
 
-  <line x1="24" y1="100" x2="776" y2="100" stroke="#003B00" stroke-width="1"/>
+  <text x="172" y="166" font-family="Courier New, monospace" font-size="11.5" fill="#FF6B35" font-weight="bold">REG-03 [AI / LANGGRAPH / ML]</text>
+  <text x="172" y="184" font-family="Courier New, monospace" font-size="12" fill="#FFB000">LangGraph · LangChain · TensorFlow · PyTorch · scikit-learn</text>
+  <line x1="172" y1="198" x2="776" y2="198" stroke="#2D2D2D" stroke-width="1"/>
 
-  <text x="24" y="124" font-family="Courier New, monospace" font-size="12.5" fill="#00FF41" font-weight="bold">[mern_stack]</text>
-  <text x="160" y="124" font-family="Courier New, monospace" font-size="12.5" fill="#00FF41">React · Next.js · Node.js · Express.js · MongoDB · TailwindCSS</text>
+  <text x="172" y="220" font-family="Courier New, monospace" font-size="11.5" fill="#FF6B35" font-weight="bold">REG-04 [DATA &amp; INFRA]</text>
+  <text x="172" y="238" font-family="Courier New, monospace" font-size="12" fill="#FFB000">PostgreSQL · MySQL · Git · Docker · REST APIs · Embedded IoT</text>
 
-  <line x1="24" y1="140" x2="776" y2="140" stroke="#003B00" stroke-width="1"/>
-
-  <text x="24" y="164" font-family="Courier New, monospace" font-size="12.5" fill="#00FF41" font-weight="bold">[ai_agents]</text>
-  <text x="160" y="164" font-family="Courier New, monospace" font-size="12.5" fill="#00FF41">LangGraph · LangChain · TensorFlow · PyTorch · scikit-learn</text>
-
-  <line x1="24" y1="180" x2="776" y2="180" stroke="#003B00" stroke-width="1"/>
-
-  <text x="24" y="204" font-family="Courier New, monospace" font-size="12.5" fill="#00FF41" font-weight="bold">[data_infra]</text>
-  <text x="160" y="204" font-family="Courier New, monospace" font-size="12.5" fill="#00FF41">PostgreSQL · MySQL · Git · Docker · REST APIs · JWT / Auth</text>
-
-  <line x1="24" y1="220" x2="776" y2="220" stroke="#003B00" stroke-width="1"/>
-
-  <text x="24" y="244" font-family="Courier New, monospace" font-size="12.5" fill="#00FF41" font-weight="bold">[iot_edge]</text>
-  <text x="160" y="244" font-family="Courier New, monospace" font-size="12.5" fill="#00FF41">Embedded Sensors · Real-Time Telemetry · Healthcare IoT</text>
-
-  <!-- Footer cursor -->
-  <text x="24" y="286" font-family="Courier New, monospace" font-size="12" fill="#00AA30">
-    -- END OF FILE (100%) --   akansh@phosphor:~$
+  <text x="172" y="270" font-family="Courier New, monospace" font-size="10.5" fill="#FFB000" opacity="0.75">
+    TAPE SEEK: 0.4ms  ·  PARITY: EVEN  ·  BLOCKSIZE: 80 CHARS
   </text>
-  <rect x="366" y="274" width="8" height="14" fill="#00FF41">
-    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
-  </rect>
 </svg>

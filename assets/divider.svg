@@ -1,25 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="28" viewBox="0 0 800 28">
   <defs>
-    <linearGradient id="sweep" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00FF41" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#00FF41" stop-opacity="1"/>
-      <stop offset="100%" stop-color="#00FF41" stop-opacity="0"/>
-    </linearGradient>
-    <clipPath id="div-clip">
-      <rect x="10" y="12" width="780" height="4" rx="2"/>
+    <clipPath id="punch-clip">
+      <rect x="10" y="8" width="780" height="12"/>
     </clipPath>
   </defs>
 
   <rect width="800" height="28" fill="none"/>
-  <!-- Base dim phosphor trace -->
-  <line x1="10" y1="14" x2="790" y2="14" stroke="#003B00" stroke-width="1.5"/>
-  <circle cx="10" cy="14" r="2.5" fill="#00FF41" opacity="0.7"/>
-  <circle cx="790" cy="14" r="2.5" fill="#00FF41" opacity="0.7"/>
-
-  <!-- Sweeping phosphor beam -->
-  <g clip-path="url(#div-clip)">
-    <rect x="-160" y="12" width="160" height="4" fill="url(#sweep)">
-      <animate attributeName="x" values="-160;800" dur="2.8s" repeatCount="indefinite"/>
-    </rect>
+  <!-- Perforated punch-card tear line -->
+  <line x1="10" y1="14" x2="790" y2="14" stroke="#2D2D2D" stroke-width="2" stroke-dasharray="6,6"/>
+  <g clip-path="url(#punch-clip)">
+    <line x1="-200" y1="14" x2="0" y2="14" stroke="#FFB000" stroke-width="2" stroke-dasharray="6,6">
+      <animate attributeName="x1" values="-200;800" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0;1000" dur="3s" repeatCount="indefinite"/>
+    </line>
   </g>
+  <rect x="340" y="6" width="120" height="16" fill="#0D1117" stroke="#FFB000" stroke-width="1" stroke-opacity="0.5" rx="3"/>
+  <text x="400" y="17.5" font-family="Courier New, monospace" font-size="9.5" fill="#FFB000" text-anchor="middle">
+    // CUT HERE //
+  </text>
 </svg>

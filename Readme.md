@@ -1,16 +1,16 @@
 <!-- ═══════════════════════════════════════════════════════════════
      AkanshtTiwary — GitHub Profile README
-     Theme  : Phosphor Terminal (Concept A)
-     Palette: #00FF41 (phosphor) · #0D1117 (CRT black) · #003B00 (dim) · #1A1A2E (shell)
+     Theme  : Mainframe Operator (Concept C)
+     Palette: #FFB000 (amber) · #0D1117 (black) · #FF6B35 (orange) · #2D2D2D (panel)
 ═══════════════════════════════════════════════════════════════ -->
 
-<!-- ░░░ HERO BANNER — CRT PHOSPHOR MONITOR ░░░ -->
+<!-- ░░░ HERO BANNER — MAINFRAME OPERATOR LOGIN ░░░ -->
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)"  srcset="./assets/header-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg"/>
-  <img src="./assets/header-dark.svg" alt="Akansh Tiwary — Phosphor Terminal" width="800"/>
+  <img src="./assets/header-dark.svg" alt="IBM-3090 Mainframe Console — Operator Akansh Tiwary" width="800"/>
 </picture>
 
 </div>
@@ -21,26 +21,26 @@
 <div align="center">
 
 ```
-> Engineering full-stack MERN & AI agent systems, teaching K-12 English, and inventing healthcare IoT.
+> Operator Akansh Tiwary: Building MERN & LangGraph AI systems, teaching K-12 English, inventing IoT healthcare.
 ```
 
-[![Profile Views](https://komarev.com/ghpvc/?username=AkanshtTiwary&style=flat-square&color=00FF41&label=TTY+VISITORS)](https://github.com/AkanshtTiwary)
-[![GitHub followers](https://img.shields.io/github/followers/AkanshtTiwary?style=flat-square&color=00FF41&labelColor=0D1117&label=FOLLOWERS)](https://github.com/AkanshtTiwary?tab=followers)
-[![GitHub stars](https://img.shields.io/github/stars/AkanshtTiwary?style=flat-square&color=003B00&labelColor=0D1117&label=STARS)](https://github.com/AkanshtTiwary)
+[![Profile Views](https://komarev.com/ghpvc/?username=AkanshtTiwary&style=flat-square&color=FFB000&label=LOGINS)](https://github.com/AkanshtTiwary)
+[![GitHub followers](https://img.shields.io/github/followers/AkanshtTiwary?style=flat-square&color=FFB000&labelColor=0D1117&label=OPERATORS)](https://github.com/AkanshtTiwary?tab=followers)
+[![GitHub stars](https://img.shields.io/github/stars/AkanshtTiwary?style=flat-square&color=FF6B35&labelColor=0D1117&label=STARS)](https://github.com/AkanshtTiwary)
 
 </div>
 
 <br/>
 
-<!-- ░░░ SIGNATURE ELEMENT — ANIMATED TERMINAL SESSION ░░░ -->
+<!-- ░░░ SIGNATURE ELEMENT — BLINKING STATUS DASHBOARD ░░░ -->
 <div align="center">
-  <img src="./assets/terminal-session.svg" alt="Animated Terminal Session — whoami, patent, active processes" width="800"/>
+  <img src="./assets/status-dashboard.svg" alt="Mainframe Status Dashboard" width="800"/>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="./assets/divider.svg" alt="phosphor divider" width="800"/>
+  <img src="./assets/divider.svg" alt="punch-card divider" width="800"/>
 </div>
 
 <br/>
@@ -48,7 +48,7 @@
 <!-- ░░░ FEATURED PROJECTS ░░░ -->
 <div align="center">
 
-### `$ ls -la ~/projects/`
+### `JOB QUEUE // FEATURED PUNCH-CARDS`
 
 <a href="https://github.com/AkanshtTiwary/SecureBankingTransactions">
   <img src="./assets/project-card-1.svg" alt="SecureBankingTransactions" width="800"/>
@@ -71,7 +71,7 @@
 <br/>
 
 <div align="center">
-  <img src="./assets/divider.svg" alt="phosphor divider" width="800"/>
+  <img src="./assets/divider.svg" alt="punch-card divider" width="800"/>
 </div>
 
 <br/>
@@ -79,16 +79,16 @@
 <!-- ░░░ TECH STACK ░░░ -->
 <div align="center">
 
-### `$ cat ~/.techstack`
+### `IBM-3420 // TAPE SUBSYSTEMS`
 
-<img src="./assets/techstack.svg" alt="Tech Stack Dotfile" width="800"/>
+<img src="./assets/techstack.svg" alt="Mainframe Magnetic Tape Tech Stack" width="800"/>
 
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="./assets/divider.svg" alt="phosphor divider" width="800"/>
+  <img src="./assets/divider.svg" alt="punch-card divider" width="800"/>
 </div>
 
 <br/>
@@ -96,20 +96,20 @@
 <!-- ░░░ STATS + CONTRIBUTION SNAKE ░░░ -->
 <div align="center">
 
-### `$ top -u AkanshtTiwary`
+### `TELEMETRY // METRICS & CONTRIBUTION TRACE`
 
 <img height="175em"
-  src="https://github-readme-stats.vercel.app/api?username=AkanshtTiwary&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=00FF41&icon_color=00FF41&text_color=00AA30&ring_color=00FF41&border_color=003B00"
+  src="https://github-readme-stats.vercel.app/api?username=AkanshtTiwary&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=FFB000&icon_color=FF6B35&text_color=FFB000&ring_color=FFB000&border_color=2D2D2D"
   alt="GitHub Stats"/>
 &nbsp;
 <img height="175em"
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=AkanshtTiwary&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=00FF41&text_color=00AA30"
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=AkanshtTiwary&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=FFB000&text_color=FFB000"
   alt="Top Languages"/>
 
 <br/><br/>
 
 <img
-  src="https://github-readme-streak-stats.herokuapp.com/?user=AkanshtTiwary&theme=dark&hide_border=true&background=0D1117&stroke=003B00&ring=00FF41&fire=00FF41&currStreakLabel=00FF41&sideLabels=00AA30&dates=00AA30"
+  src="https://github-readme-streak-stats.herokuapp.com/?user=AkanshtTiwary&theme=dark&hide_border=true&background=0D1117&stroke=2D2D2D&ring=FFB000&fire=FF6B35&currStreakLabel=FFB000&sideLabels=FFB000&dates=FF6B35"
   alt="Commit Streak"
   width="600"/>
 
@@ -129,7 +129,7 @@
 <br/>
 
 <div align="center">
-  <img src="./assets/divider.svg" alt="phosphor divider" width="800"/>
+  <img src="./assets/divider.svg" alt="punch-card divider" width="800"/>
 </div>
 
 <br/>
@@ -137,7 +137,7 @@
 <!-- ░░░ PATENT & ACHIEVEMENTS ░░░ -->
 <div align="center">
 
-### `$ modinfo iot-smart-cushion.ko`
+### `CLEARANCE // PATENT RECORD`
 
 <img src="./assets/patent-card.svg" alt="Patent: An IoT-Integrated Smart Cushion System" width="800"/>
 
@@ -146,7 +146,7 @@
 <br/>
 
 <div align="center">
-  <img src="./assets/divider.svg" alt="phosphor divider" width="800"/>
+  <img src="./assets/divider.svg" alt="punch-card divider" width="800"/>
 </div>
 
 <br/>
@@ -154,20 +154,20 @@
 <!-- ░░░ CONTACT ░░░ -->
 <div align="center">
 
-### `$ ssh connect@akanshtiwary.dev`
+### `UPLINK // OPEN CHANNELS`
 
-<img src="./assets/contact.svg" alt="Contact Terminal" width="800"/>
+<img src="./assets/contact.svg" alt="Mainframe Uplink Console" width="800"/>
 
 <br/><br/>
 
-[![Email](https://img.shields.io/badge/akanshtiwary2k05%40gmail.com-0D1117?style=for-the-badge&logo=gmail&logoColor=00FF41)](mailto:akanshtiwary2k05@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00FF41)](https://linkedin.com/in/akansh-tiwary)
-[![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00FF41)](https://github.com/AkanshtTiwary)
+[![Email](https://img.shields.io/badge/akanshtiwary2k05%40gmail.com-0D1117?style=for-the-badge&logo=gmail&logoColor=FFB000)](mailto:akanshtiwary2k05@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=FFB000)](https://linkedin.com/in/akansh-tiwary)
+[![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=FFB000)](https://github.com/AkanshtTiwary)
 
 <br/>
 
 ```
-[tty1] Session active · Phosphor P39 · Akansh Tiwary
+[IBM-3090] OPERATOR TIWARY · SESSION ACTIVE · AMBER PHOSPHOR
 ```
 
 </div>
