@@ -1,32 +1,38 @@
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;height=142&amp;section=header&amp;color=0%3A061015%2C60%3A07394A%2C100%3A086477&amp;text=Akansh%20Tiwary&amp;fontSize=48&amp;fontAlignY=40&amp;fontColor=FFFFFF&amp;animation=fadeIn" alt="Akansh Tiwary">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=monospace&amp;size=19&amp;duration=3600&amp;pause=2500&amp;color=22D3EE&amp;center=true&amp;vCenter=true&amp;width=650&amp;height=34&amp;lines=I%20build%20backends%2C%20and%20the%20AI%20agents%20that%20run%20on%20them."><img src="https://readme-typing-svg.demolab.com/?font=monospace&amp;size=19&amp;duration=3600&amp;pause=2500&amp;color=00677C&amp;center=true&amp;vCenter=true&amp;width=650&amp;height=34&amp;lines=I%20build%20backends%2C%20and%20the%20AI%20agents%20that%20run%20on%20them." width="650" alt="I build backends, and the AI agents that run on them."></picture>
-</p>
+![Akansh Tiwary — Backend engineering and applied AI](./assets/profile/architecture.svg)
 
-## About me
+I’m a final-year Computer Science and Engineering student at Lovely Professional University. I build full-stack applications with a focus on how a request crosses services, how a transfer reaches the ledger, and how an AI answer can be grounded in source material.
 
-- I’m a final-year Computer Science and Engineering student at Lovely Professional University.
-- I’m a full-stack developer with a back-end focus on transaction APIs and event-driven services.
-- I use LangChain and LangGraph to orchestrate LLMs in multi-step workflows.
+I also led HackWithVertos, a 36-hour hackathon with 700+ participants, and co-invented a patented IoT cushion for respiratory monitoring.
 
-## Tech stack
+## Technical expertise
 
-| Backend | AI | Database | Frontend | Tools |
-| :---: | :---: | :---: | :---: | :---: |
-| <img src="https://skillicons.dev/icons?i=nodejs,express,ts" height="26" alt="Node.js, Express, TypeScript"> | <img src="https://img.shields.io/badge/LangChain-075568?style=flat-square" alt="LangChain"> <img src="https://img.shields.io/badge/LangGraph-075568?style=flat-square" alt="LangGraph"> | <img src="https://skillicons.dev/icons?i=mongodb,redis" height="26" alt="MongoDB, Redis"> | <img src="https://skillicons.dev/icons?i=react,js" height="26" alt="React, JavaScript"> | <img src="https://skillicons.dev/icons?i=git,docker,postman" height="26" alt="Git, Docker, Postman"> |
+<img src="./assets/profile/core-tools.svg" height="32" alt="TypeScript, Node.js, MongoDB, RabbitMQ, React and Docker">
+
+| Area | Technologies and practices |
+| --- | --- |
+| Languages | C++, Python, JavaScript, TypeScript, C |
+| Backend & architecture | Node.js, Express, REST APIs, microservices, JWT authentication |
+| AI & agent workflows | LangChain, retrieval-augmented generation, multi-agent systems and multi-LLM orchestration (exploring) |
+| Databases & messaging | MongoDB, Redis, BullMQ, RabbitMQ |
+| DevOps & cloud | Docker, Jenkins |
+| Frontend | React |
+| Tools & platforms | Git, GitHub, Postman, Netlify, Vercel |
 
 ## Featured projects
 
-| Project | What it does | Stack |
-| --- | --- | --- |
-| [Backend-Ledger](https://github.com/AkanshtTiwary/Backend-Ledger) | Posts both sides of a transfer in one database transaction. Retrying a completed request returns the original result. | Node.js, Express, MongoDB |
-| [ServiQ](https://github.com/AkanshtTiwary/ServiQ-Local-Services-Marketplace) | Connects customers with local service providers and sends booking notifications through a message queue. | TypeScript, Express, MongoDB, RabbitMQ |
-| [FreakyTravellers](https://github.com/AkanshtTiwary/FreakyTravellers) | Plans trips around a budget, optimizes routes and handles payments through Razorpay. | MongoDB, Express, React, Node.js, Razorpay |
+### [ServiQ · Local services marketplace](https://github.com/AkanshtTiwary/ServiQ-Local-Services-Marketplace)
 
-## Achievements
+A marketplace in development for customers and local service professionals. An Express gateway routes requests to authentication, profile and booking services. The mail service consumes RabbitMQ messages so the authentication service can hand off one-time-password delivery.
 
-- Led **HackWithVertos**, a 36-hour hackathon with **700+ participants**.
-- Co-inventor on a patent for an **IoT smart cushion** that monitors breathing during sleep.
+**Built with** TypeScript, Express, MongoDB, RabbitMQ and React. [Explore the gateway and services →](https://github.com/AkanshtTiwary/ServiQ-Local-Services-Marketplace/tree/HEAD/serviq-backend/services)
+
+### [Backend Ledger · Double-entry accounting API](https://github.com/AkanshtTiwary/Backend-Ledger)
+
+An accounting prototype that models a transfer as a debit to the sender and an equal credit to the recipient. The controller writes the entries in one MongoDB transaction and looks up repeat requests by idempotency key. The account model calculates balances from credits minus debits.
+
+**Built with** JavaScript, Node.js, Express and Mongoose. [Read the transfer controller →](https://github.com/AkanshtTiwary/Backend-Ledger/blob/HEAD/src/controllers/transaction.controller.js)
+
+**Also built** [FreakyTravellers](https://github.com/AkanshtTiwary/FreakyTravellers), a budget-aware trip planner with route optimization and Razorpay integration.
 
 ## GitHub activity
 
@@ -35,8 +41,12 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AkanshtTiwary/AkanshtTiwary/refs/heads/output/top-langs-dark.svg"><img src="https://raw.githubusercontent.com/AkanshtTiwary/AkanshtTiwary/refs/heads/output/top-langs-light.svg" width="350" alt="Top languages in my public repositories by code size"></picture>
 </p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AkanshtTiwary/AkanshtTiwary/refs/heads/output/github-snake-dark.svg"><img src="https://raw.githubusercontent.com/AkanshtTiwary/AkanshtTiwary/refs/heads/output/github-snake.svg" width="100%" alt="Animated snake following my GitHub contribution calendar"></picture>
+[Contribution calendar](https://github.com/AkanshtTiwary?tab=overview) · [Public repositories](https://github.com/AkanshtTiwary?tab=repositories)
+
+## Currently exploring
+
+My [PDF question-answering project](https://github.com/AkanshtTiwary/RAG-Based-Mini-PDF-Question-Answering-Chatbot) retrieves relevant passages before asking a model to answer. I’m familiar with LangGraph and am exploring how agents can share that context and decide which model to call next.
 
 ## Connect
 
-<a href="mailto:akanshtiwary2k05@gmail.com"><img src="https://img.shields.io/badge/Email-075568?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email"></a> <a href="https://www.linkedin.com/in/akansh-tiwary2526"><img src="https://img.shields.io/badge/LinkedIn-075568?style=flat-square" alt="LinkedIn"></a> <a href="https://portfolio-omega-sepia-67.vercel.app"><img src="https://img.shields.io/badge/Portfolio-075568?style=flat-square&amp;logo=vercel&amp;logoColor=white" alt="Portfolio"></a>
+[Email](mailto:akanshtiwary2k05@gmail.com) · [LinkedIn](https://www.linkedin.com/in/akansh-tiwary2526) · [Portfolio](https://portfolio-omega-sepia-67.vercel.app)

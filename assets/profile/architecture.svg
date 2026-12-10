@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="178" viewBox="0 0 880 178" role="img" aria-labelledby="title desc">
+  <title id="title">Akansh Tiwary</title>
+  <desc id="desc">Backend engineering and applied AI. A gateway branches into a database and a message queue.</desc>
+  <defs>
+    <linearGradient id="bg"><stop stop-color="#080f16"/><stop offset=".64" stop-color="#0b1b25"/><stop offset="1" stop-color="#0a2b34"/></linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#59828b" opacity=".38"/></pattern>
+  </defs>
+  <rect width="880" height="178" rx="12" fill="url(#bg)"/>
+  <rect x="505" y="0" width="375" height="178" fill="url(#grid)"/>
+  <path d="M35 37h36" stroke="#44d8dc" stroke-width="4"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="32" y="99" font-size="54" font-weight="700" fill="#f2f7f9">Akansh Tiwary</text>
+    <text x="36" y="136" font-size="22" fill="#91dce2">Backend engineering &amp; applied AI</text>
+  </g>
+  <g stroke="#51c7d0" stroke-width="2" fill="none">
+    <path d="M542 89h43m49 0h32q12 0 12-12V58q0-12 12-12h41m-97 43h32q12 0 12 12v19q0 12 12 12h41"/>
+    <circle cx="538" cy="89" r="4" fill="#8eeaec"/>
+    <rect x="585" y="68" width="49" height="42" rx="7" fill="#102e39"/>
+    <path d="m602 81-7 8 7 8m15-16 7 8-7 8"/>
+    <path d="M733 37v18c0 10 43 10 43 0V37m-43 9c0 10 43 10 43 0"/><ellipse cx="754.5" cy="37" rx="21.5" ry="7"/>
+    <rect x="733" y="121" width="43" height="22" rx="4"/><path d="M744 126v12m10-12v12m10-12v12"/>
+  </g>
+</svg>
