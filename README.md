@@ -1,48 +1,42 @@
 <p align="center">
-  <img src="./assets/profile/header.svg" width="100%" alt="Akansh Tiwary · BTech CSE student and back-end engineer">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=monospace&amp;size=19&amp;duration=2300&amp;pause=1400&amp;center=true&amp;vCenter=true&amp;width=450&amp;height=36&amp;color=D4D4D4&amp;lines=Designing%20transaction%20APIs%3BWorking%20with%20double-entry%20ledgers%3BExploring%20distributed%20services"><img src="https://readme-typing-svg.demolab.com?font=monospace&amp;size=19&amp;duration=2300&amp;pause=1400&amp;center=true&amp;vCenter=true&amp;width=450&amp;height=36&amp;color=454545&amp;lines=Designing%20transaction%20APIs%3BWorking%20with%20double-entry%20ledgers%3BExploring%20distributed%20services" width="450" alt="Designing transaction APIs · Working with double-entry ledgers · Exploring distributed services"></picture>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;height=142&amp;section=header&amp;color=0%3A061015%2C60%3A07394A%2C100%3A086477&amp;text=Akansh%20Tiwary&amp;fontSize=48&amp;fontAlignY=40&amp;fontColor=FFFFFF&amp;animation=fadeIn" alt="Akansh Tiwary">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=monospace&amp;size=19&amp;duration=3600&amp;pause=2500&amp;color=22D3EE&amp;center=true&amp;vCenter=true&amp;width=650&amp;height=34&amp;lines=I%20build%20backends%2C%20and%20the%20AI%20agents%20that%20run%20on%20them."><img src="https://readme-typing-svg.demolab.com/?font=monospace&amp;size=19&amp;duration=3600&amp;pause=2500&amp;color=00677C&amp;center=true&amp;vCenter=true&amp;width=650&amp;height=34&amp;lines=I%20build%20backends%2C%20and%20the%20AI%20agents%20that%20run%20on%20them." width="650" alt="I build backends, and the AI agents that run on them."></picture>
 </p>
 
 ## About me
 
-- I build back-end APIs for service bookings, trip planning and money transfers.
-- I’m learning how to handle retries safely and practising data structures in C++.
-- I’m interested in back-end roles where I can work on payments and databases.
+- I’m a final-year Computer Science and Engineering student at Lovely Professional University.
+- I’m a full-stack developer with a back-end focus on transaction APIs and event-driven services.
+- I use LangChain and LangGraph to orchestrate LLMs in multi-step workflows.
 
 ## Tech stack
 
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/stack-dark.svg"><img src="./assets/profile/stack-light.svg" width="420" alt="Languages: JavaScript and PHP. Backend: Node.js, Express and Laravel. Database: MongoDB. Tools: Git and Docker."></picture>
-</p>
+| Backend | AI | Database | Frontend | Tools |
+| :---: | :---: | :---: | :---: | :---: |
+| <img src="https://skillicons.dev/icons?i=nodejs,express,ts" height="26" alt="Node.js, Express, TypeScript"> | <img src="https://img.shields.io/badge/LangChain-075568?style=flat-square" alt="LangChain"> <img src="https://img.shields.io/badge/LangGraph-075568?style=flat-square" alt="LangGraph"> | <img src="https://skillicons.dev/icons?i=mongodb,redis" height="26" alt="MongoDB, Redis"> | <img src="https://skillicons.dev/icons?i=react,js" height="26" alt="React, JavaScript"> | <img src="https://skillicons.dev/icons?i=git,docker,postman" height="26" alt="Git, Docker, Postman"> |
 
 ## Featured projects
 
-| Project | What it does | Built with |
+| Project | What it does | Stack |
 | --- | --- | --- |
-| [ServiQ-Local-Services-Marketplace](https://github.com/AkanshtTiwary/ServiQ-Local-Services-Marketplace) | Connects customers with local service providers and queues booking emails through RabbitMQ. | TypeScript, Express, MongoDB, RabbitMQ |
-| [FreakyTravellers](https://github.com/AkanshtTiwary/FreakyTravellers) | Builds an itinerary around the route, travel dates, group size and budget. | Node.js, Express, MongoDB |
-| [Backend-Ledger](https://github.com/AkanshtTiwary/Backend-Ledger) | Posts matching debits and credits in one database transaction. Retrying a completed transfer returns its recorded result. | Node.js, Express, MongoDB |
+| [Backend-Ledger](https://github.com/AkanshtTiwary/Backend-Ledger) | Posts both sides of a transfer in one database transaction. Retrying a completed request returns the original result. | Node.js, Express, MongoDB |
+| [ServiQ](https://github.com/AkanshtTiwary/ServiQ-Local-Services-Marketplace) | Connects customers with local service providers and sends booking notifications through a message queue. | TypeScript, Express, MongoDB, RabbitMQ |
+| [FreakyTravellers](https://github.com/AkanshtTiwary/FreakyTravellers) | Plans trips around a budget, optimizes routes and handles payments through Razorpay. | MongoDB, Express, React, Node.js, Razorpay |
+
+## Achievements
+
+- Led **HackWithVertos**, a 36-hour hackathon with **700+ participants**.
+- Co-inventor on a patent for an **IoT smart cushion** that monitors breathing during sleep.
 
 ## GitHub activity
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AkanshtTiwary/AkanshtTiwary/output/stats-dark.svg?palette=graphite"><img src="https://raw.githubusercontent.com/AkanshtTiwary/AkanshtTiwary/output/stats-light.svg?palette=graphite" width="360" alt="GitHub activity for Akansh Tiwary"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AkanshtTiwary/AkanshtTiwary/output/top-langs-dark.svg?palette=graphite"><img src="https://raw.githubusercontent.com/AkanshtTiwary/AkanshtTiwary/output/top-langs-light.svg?palette=graphite" width="360" alt="Most-used languages in public repositories by code size"></picture>
-</p>
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=AkanshtTiwary&amp;bg_color=000000&amp;color=CCCCCC&amp;title_color=D4D4D4&amp;line=D4D4D4&amp;point=D4D4D4&amp;area_color=777777&amp;area=true&amp;hide_border=true&amp;radius=8&amp;custom_title=Contributions%20over%20the%20last%20month"><img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=AkanshtTiwary&amp;bg_color=000000&amp;color=CCCCCC&amp;title_color=D4D4D4&amp;line=D4D4D4&amp;point=D4D4D4&amp;area_color=777777&amp;area=true&amp;hide_border=true&amp;radius=8&amp;custom_title=Contributions%20over%20the%20last%20month" width="100%" alt="Daily GitHub contributions over the last month"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AkanshtTiwary/AkanshtTiwary/refs/heads/output/stats-dark.svg"><img src="https://raw.githubusercontent.com/AkanshtTiwary/AkanshtTiwary/refs/heads/output/stats-light.svg" width="350" alt="GitHub contribution statistics"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AkanshtTiwary/AkanshtTiwary/refs/heads/output/top-langs-dark.svg"><img src="https://raw.githubusercontent.com/AkanshtTiwary/AkanshtTiwary/refs/heads/output/top-langs-light.svg" width="350" alt="Top languages in my public repositories by code size"></picture>
 </p>
 
-## Contribution snake
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AkanshtTiwary/AkanshtTiwary/refs/heads/output/github-snake-dark.svg"><img src="https://raw.githubusercontent.com/AkanshtTiwary/AkanshtTiwary/refs/heads/output/github-snake.svg" width="100%" alt="Animated snake following my GitHub contribution calendar"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AkanshtTiwary/AkanshtTiwary/output/github-snake-dark.svg?palette=graphite"><img src="https://raw.githubusercontent.com/AkanshtTiwary/AkanshtTiwary/output/github-snake.svg?palette=graphite" width="100%" alt="An animated snake traces my GitHub contribution calendar"></picture>
+## Connect
 
-## Connect with me
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/akansh-tiwary2526"><img src="https://img.shields.io/badge/LinkedIn-171717?style=flat-square" alt="LinkedIn"></a>
-  <a href="mailto:akanshtiwary2k05@gmail.com"><img src="https://img.shields.io/badge/Email-171717?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email"></a>
-  <a href="https://portfolio-omega-sepia-67.vercel.app"><img src="https://img.shields.io/badge/Portfolio-171717?style=flat-square&amp;logo=vercel&amp;logoColor=white" alt="Portfolio"></a>
-</p>
-
-<img src="./assets/profile/footer.svg" width="100%" alt="Black and graphite closing wave">
+<a href="mailto:akanshtiwary2k05@gmail.com"><img src="https://img.shields.io/badge/Email-075568?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email"></a> <a href="https://www.linkedin.com/in/akansh-tiwary2526"><img src="https://img.shields.io/badge/LinkedIn-075568?style=flat-square" alt="LinkedIn"></a> <a href="https://portfolio-omega-sepia-67.vercel.app"><img src="https://img.shields.io/badge/Portfolio-075568?style=flat-square&amp;logo=vercel&amp;logoColor=white" alt="Portfolio"></a>
