@@ -26,8 +26,8 @@
 ## GitHub activity
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AkanshtTiwary/AkanshtTiwary/output/stats-dark.svg"><img src="https://raw.githubusercontent.com/AkanshtTiwary/AkanshtTiwary/output/stats-light.svg" width="360" alt="GitHub activity for Akansh Tiwary"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AkanshtTiwary/AkanshtTiwary/output/top-langs-dark.svg"><img src="https://raw.githubusercontent.com/AkanshtTiwary/AkanshtTiwary/output/top-langs-light.svg" width="360" alt="Most-used languages in public repositories by code size"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AkanshtTiwary/AkanshtTiwary/output/stats-dark.svg?palette=graphite"><img src="https://raw.githubusercontent.com/AkanshtTiwary/AkanshtTiwary/output/stats-light.svg?palette=graphite" width="360" alt="GitHub activity for Akansh Tiwary"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AkanshtTiwary/AkanshtTiwary/output/top-langs-dark.svg?palette=graphite"><img src="https://raw.githubusercontent.com/AkanshtTiwary/AkanshtTiwary/output/top-langs-light.svg?palette=graphite" width="360" alt="Most-used languages in public repositories by code size"></picture>
 </p>
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=AkanshtTiwary&amp;bg_color=000000&amp;color=CCCCCC&amp;title_color=D4D4D4&amp;line=D4D4D4&amp;point=D4D4D4&amp;area_color=777777&amp;area=true&amp;hide_border=true&amp;radius=8&amp;custom_title=Contributions%20over%20the%20last%20month"><img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=AkanshtTiwary&amp;bg_color=000000&amp;color=CCCCCC&amp;title_color=D4D4D4&amp;line=D4D4D4&amp;point=D4D4D4&amp;area_color=777777&amp;area=true&amp;hide_border=true&amp;radius=8&amp;custom_title=Contributions%20over%20the%20last%20month" width="100%" alt="Daily GitHub contributions over the last month"></picture>
@@ -35,7 +35,7 @@
 
 ## Contribution snake
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AkanshtTiwary/AkanshtTiwary/output/github-snake-dark.svg"><img src="https://raw.githubusercontent.com/AkanshtTiwary/AkanshtTiwary/output/github-snake.svg" width="100%" alt="An animated snake traces my GitHub contribution calendar"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AkanshtTiwary/AkanshtTiwary/output/github-snake-dark.svg?palette=graphite"><img src="https://raw.githubusercontent.com/AkanshtTiwary/AkanshtTiwary/output/github-snake.svg?palette=graphite" width="100%" alt="An animated snake traces my GitHub contribution calendar"></picture>
 
 ## Connect with me
 
