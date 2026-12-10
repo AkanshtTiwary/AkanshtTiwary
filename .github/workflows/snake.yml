@@ -1,38 +1,65 @@
-name: 🐍 Contribution Snake
-
+name: Refresh profile graphics
 on:
   schedule:
-    # Runs every 12 hours
-    - cron: "0 */12 * * *"
+    - cron: "17 2 * * *"
   workflow_dispatch:
-  push:
-    branches: [main]
+
+concurrency:
+  group: profile-graphics
+  cancel-in-progress: false
 
 jobs:
-  generate-snake:
-    name: Generate Snake Animation
+  generate:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
-
+    timeout-minutes: 15
     permissions:
       contents: write
-
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-
-      - name: Generate Snake (dark + light)
-        uses: Platane/snk@v3
+      - name: Generate light and dark contribution snakes
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-snake.svg?palette=github
-            dist/github-snake-dark.svg?palette=github-dark&color_dots=#00FF41&color_empty=#0D1117&color_snake=#FF6B35
+            dist/github-snake.svg?color_snake=#0e7490&color_dots=#e7eff4,#c6e6ed,#89cddc,#449db4,#155e75
+            dist/github-snake-dark.svg?color_snake=#67e8f9&color_dots=#17283b,#1c4154,#206278,#328fa3,#53b8c9
 
-      - name: Push to output branch
-        uses: crazy-max/ghaction-github-pages@v3
+      - name: Render light stats card
+        uses: stats-organization/github-readme-stats-action@724e3a28206c2467298299ee29ae20bde310a383
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&hide_rank=true&hide=issues,contribs&custom_title=GitHub%20activity&bg_color=f5fafc&title_color=155e75&text_color=203449&icon_color=155e75&hide_border=true&card_width=360
+          path: dist/stats-light.svg
+          fail_on_error: true
+
+      - name: Render light top-langs card
+        uses: stats-organization/github-readme-stats-action@724e3a28206c2467298299ee29ae20bde310a383
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=4&custom_title=Top%20languages&bg_color=f5fafc&title_color=155e75&text_color=203449&icon_color=155e75&hide_border=true&card_width=360
+          path: dist/top-langs-light.svg
+          fail_on_error: true
+
+      - name: Render dark stats card
+        uses: stats-organization/github-readme-stats-action@724e3a28206c2467298299ee29ae20bde310a383
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&hide_rank=true&hide=issues,contribs&custom_title=GitHub%20activity&bg_color=102235&title_color=67e8f9&text_color=d7e8ef&icon_color=67e8f9&hide_border=true&card_width=360
+          path: dist/stats-dark.svg
+          fail_on_error: true
+
+      - name: Render dark top-langs card
+        uses: stats-organization/github-readme-stats-action@724e3a28206c2467298299ee29ae20bde310a383
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=4&custom_title=Top%20languages&bg_color=102235&title_color=67e8f9&text_color=d7e8ef&icon_color=67e8f9&hide_border=true&card_width=360
+          path: dist/top-langs-dark.svg
+          fail_on_error: true
+
+      - name: Publish generated SVGs
+        uses: crazy-max/ghaction-github-pages@df5cc2bfa78282ded844b354faee141f06b41865 # v4
         with:
           target_branch: output
           build_dir: dist
+          keep_history: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
