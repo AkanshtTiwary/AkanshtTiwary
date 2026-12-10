@@ -20,14 +20,14 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-snake.svg?color_snake=#0e7490&color_dots=#e7eff4,#c6e6ed,#89cddc,#449db4,#155e75
-            dist/github-snake-dark.svg?color_snake=#67e8f9&color_dots=#17283b,#1c4154,#206278,#328fa3,#53b8c9
+            dist/github-snake.svg?color_snake=#171717&color_dots=#ededed,#c7c7c7,#949494,#626262,#343434
+            dist/github-snake-dark.svg?color_snake=#fafafa&color_dots=#191919,#373737,#606060,#909090,#bdbdbd
 
       - name: Render light stats card
         uses: stats-organization/github-readme-stats-action@724e3a28206c2467298299ee29ae20bde310a383
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&hide_rank=true&hide=issues,contribs&custom_title=GitHub%20activity&bg_color=f5fafc&title_color=155e75&text_color=203449&icon_color=155e75&hide_border=true&card_width=360
+          options: username=${{ github.repository_owner }}&show_icons=true&hide_rank=true&hide=issues,contribs&custom_title=GitHub%20activity&bg_color=000000&title_color=ededed&text_color=cccccc&icon_color=ededed&hide_border=true&card_width=360
           path: dist/stats-light.svg
           fail_on_error: true
 
@@ -35,7 +35,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@724e3a28206c2467298299ee29ae20bde310a383
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=4&custom_title=Top%20languages&bg_color=f5fafc&title_color=155e75&text_color=203449&icon_color=155e75&hide_border=true&card_width=360
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=4&custom_title=Top%20languages&bg_color=000000&title_color=ededed&text_color=cccccc&icon_color=ededed&hide_border=true&card_width=360
           path: dist/top-langs-light.svg
           fail_on_error: true
 
@@ -43,7 +43,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@724e3a28206c2467298299ee29ae20bde310a383
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&hide_rank=true&hide=issues,contribs&custom_title=GitHub%20activity&bg_color=102235&title_color=67e8f9&text_color=d7e8ef&icon_color=67e8f9&hide_border=true&card_width=360
+          options: username=${{ github.repository_owner }}&show_icons=true&hide_rank=true&hide=issues,contribs&custom_title=GitHub%20activity&bg_color=000000&title_color=ededed&text_color=cccccc&icon_color=ededed&hide_border=true&card_width=360
           path: dist/stats-dark.svg
           fail_on_error: true
 
@@ -51,7 +51,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@724e3a28206c2467298299ee29ae20bde310a383
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=4&custom_title=Top%20languages&bg_color=102235&title_color=67e8f9&text_color=d7e8ef&icon_color=67e8f9&hide_border=true&card_width=360
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=4&custom_title=Top%20languages&bg_color=000000&title_color=ededed&text_color=cccccc&icon_color=ededed&hide_border=true&card_width=360
           path: dist/top-langs-dark.svg
           fail_on_error: true
 
