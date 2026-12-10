@@ -11,9 +11,14 @@
 
 ## Tech stack
 
-| Backend | AI | Database | Frontend | Tools |
-| :---: | :---: | :---: | :---: | :---: |
-| <img src="https://skillicons.dev/icons?i=nodejs,express,ts" height="26" alt="Node.js, Express, TypeScript"> | <img src="https://img.shields.io/badge/LangChain-075568?style=flat-square" alt="LangChain"> <img src="https://img.shields.io/badge/LangGraph-075568?style=flat-square" alt="LangGraph"> | <img src="https://skillicons.dev/icons?i=mongodb,redis" height="26" alt="MongoDB, Redis"> | <img src="https://skillicons.dev/icons?i=react,js" height="26" alt="React, JavaScript"> | <img src="https://skillicons.dev/icons?i=git,docker,postman" height="26" alt="Git, Docker, Postman"> |
+| Area | Stack |
+|---|---|
+| Languages | ![Languages](https://skillicons.dev/icons?i=cpp,c,py,js,ts) |
+| Frontend | ![Frontend](https://skillicons.dev/icons?i=react) |
+| Backend | ![Backend](https://skillicons.dev/icons?i=nodejs,express) ![REST](https://img.shields.io/badge/REST_APIs-245466?style=for-the-badge) ![Microservices](https://img.shields.io/badge/Microservices-245466?style=for-the-badge) ![JWT](https://img.shields.io/badge/JWT-245466?style=for-the-badge&logo=jsonwebtokens) |
+| AI | ![LangChain](https://img.shields.io/badge/LangChain-245466?style=for-the-badge&logo=langchain) ![LangGraph](https://img.shields.io/badge/LangGraph-245466?style=for-the-badge&logo=langgraph) ![Agents](https://img.shields.io/badge/Multi--Agent_Systems-245466?style=for-the-badge) ![LLM](https://img.shields.io/badge/Multi--LLM_Orchestration-245466?style=for-the-badge) |
+| Data & messaging | ![Data](https://skillicons.dev/icons?i=mongodb,redis,rabbitmq) ![BullMQ](https://img.shields.io/badge/BullMQ-245466?style=for-the-badge) |
+| DevOps & tools | ![Tools](https://skillicons.dev/icons?i=docker,jenkins,git,github,postman,netlify,vercel) |
 
 ## Featured projects
 
