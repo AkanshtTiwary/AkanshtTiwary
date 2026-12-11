@@ -6,7 +6,12 @@ I also led HackWithVertos, a 36-hour hackathon with 700+ participants, and co-in
 
 ## Technical expertise
 
-<img src="./assets/profile/core-tools.svg" height="32" alt="TypeScript, Node.js, MongoDB, RabbitMQ, React and Docker">
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./Skills_Animation_Dark.gif">
+    <img src="./Skills_Animation_White.gif" width="370" alt="A rotating sphere of technology logos">
+  </picture>
+</p>
 
 | Area | Technologies and practices |
 | --- | --- |
