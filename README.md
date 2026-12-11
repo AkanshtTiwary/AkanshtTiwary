@@ -54,4 +54,4 @@ My [PDF question-answering project](https://github.com/AkanshtTiwary/RAG-Based-M
 
 ## Connect
 
-[Email](mailto:akanshtiwary2k05@gmail.com) · [LinkedIn](https://www.linkedin.com/in/akansh-tiwary2526) · [Portfolio](https://portfolio-omega-sepia-67.vercel.app)
+[Email](mailto:akanshtiwary2k05@gmail.com) · [LinkedIn](https://www.linkedin.com/in/akansh-tiwary2526) · [Portfolio](https://myportfolio-sand-tau-14.vercel.app)
